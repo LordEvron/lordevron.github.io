@@ -104,8 +104,7 @@ Look carefully at the first two views. Both of them need a very specific ingredi
 Presentism needs it because it *is* reality. The growing block needs it because it is the edge where reality grows.
 In both cases, there must be a single clock that synchronize the events in the universe are happening "right now".
 
-In Newton's world that is not a problem. Time is absolute: there is one clock for the whole universe, and "now" is the same
-for everybody, everywhere. But Newton is wrong. In Relativity, two observers moving relative to each other **disagree** about which
+But in relativity, this becomes a problem. Two observers moving relative to each other can **disagree** about which
 events are happening at the same time. And, neither of them is wrong. Each observer has their own equally valid definition of “now,” 
 even though those definitions don’t match.
 
